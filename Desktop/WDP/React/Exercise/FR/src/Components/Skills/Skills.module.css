@@ -1,0 +1,212 @@
+@media (max-width: 660px) {
+  .skills {
+    width: 100%;
+    padding: 65px 20px;
+    background-color: #f7f3ed;
+    color: #4a2c25;
+  }
+
+  .skillstitle {
+    text-align: center;
+    margin-bottom: 35px;
+  }
+
+  .skillstitle h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    color: #4a2c25;
+    margin: 12px 0;
+  }
+
+  .skillstitle p {
+    font-family: "Poppins-Regular";
+    font-size: 13px;
+    line-height: 1.8;
+    color: #85736b;
+  }
+
+  .skillstitle span {
+    font-family: "Poppins-Regular";
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #a47c62;
+  }
+
+  .skillscontainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .skillcard {
+    min-height: 125px;
+    padding: 20px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #fffdfa;
+    border: 1px solid #e8ded2;
+    border-radius: 12px;
+    transition: 0.3s ease;
+  }
+
+  .skillcard h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    color: #4a2c25;
+    margin-bottom: 10px;
+  }
+
+  .skillcard p {
+    font-family: "Poppins-Regular";
+    font-size: 11px;
+    color: #958276;
+    line-height: 1.6;
+  }
+}
+
+@media (min-width: 661px) and (max-width: 1023px) {
+  .skills {
+    width: 100%;
+    padding: 85px 45px;
+    background-color: #f7f3ed;
+    color: #4a2c25;
+  }
+
+  .skillstitle {
+    text-align: center;
+    margin-bottom: 45px;
+  }
+
+  .skillstitle h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 38px;
+    color: #4a2c25;
+    margin: 14px 0;
+  }
+
+  .skillstitle p {
+    font-family: "Poppins-Regular";
+    font-size: 14px;
+    line-height: 1.9;
+    color: #85736b;
+  }
+
+  .skillstitle span {
+    font-family: "Poppins-Regular";
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #a47c62;
+  }
+
+  .skillscontainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+
+  .skillcard {
+    min-height: 150px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #fffdfa;
+    border: 1px solid #e8ded2;
+    border-radius: 14px;
+    transition: 0.3s ease;
+  }
+
+  .skillcard h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    color: #4a2c25;
+    margin-bottom: 12px;
+  }
+
+  .skillcard p {
+    font-family: "Poppins-Regular";
+    font-size: 13px;
+    color: #958276;
+    line-height: 1.7;
+  }
+}
+
+@media (min-width: 1024px) {
+  .skills {
+    width: 100%;
+    padding: 100px 9%;
+    background-color: #f7f3ed;
+    color: #4a2c25;
+  }
+
+  .skillstitle {
+    text-align: center;
+    margin-bottom: 55px;
+  }
+
+  .skillstitle h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 48px;
+    color: #4a2c25;
+    margin: 15px 0;
+  }
+
+  .skillstitle p {
+    font-family: "Poppins-Regular";
+    font-size: 15px;
+    line-height: 1.9;
+    color: #85736b;
+  }
+
+  .skillstitle span {
+    font-family: "Poppins-Regular";
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: #a47c62;
+  }
+
+  .skillscontainer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+
+  .skillcard {
+    min-height: 175px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #fffdfa;
+    border: 1px solid #e8ded2;
+    border-radius: 16px;
+    transition: 0.3s ease;
+  }
+
+  .skillcard:hover {
+    transform: translateY(-7px);
+    border-color: #a47c62;
+    box-shadow: 0 12px 30px rgba(74, 44, 37, 0.08);
+  }
+
+  .skillcard h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    color: #4a2c25;
+    margin-bottom: 14px;
+  }
+
+  .skillcard p {
+    font-family: "Poppins-Regular";
+    font-size: 13px;
+    color: #958276;
+    line-height: 1.8;
+  }
+}

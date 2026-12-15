@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: DM, Playfair;
+}
+html {
+  scroll-behavior: smooth;
+}
+@font-face {
+  font-family: DM;
+  src: url(./Fonts/DMSerifDisplay-Regular.ttf);
+}
+@font-face {
+  font-family: Playfair;
+  src: url(./Fonts/PlayfairDisplay-VariableFont_wght.ttf);
+}

@@ -1,0 +1,237 @@
+/* Mobile */
+@media (max-width: 660px) {
+  .hero {
+    width: 100%;
+    min-height: 90vh;
+    padding: 50px 22px;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    background-color: #f7f3ed;
+    text-align: center;
+  }
+
+  .herotext {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .herotext p:first-child {
+    color: #a47c62;
+    font-size: 15px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+
+  .herotext h1 {
+    color: #4a2c25;
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 9vw, 48px);
+    line-height: 1.2;
+  }
+
+  .herotext h2 {
+    color: #a47c62;
+    font-size: 19px;
+    font-weight: 500;
+  }
+
+  .herotext p {
+    color: #80685c;
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .herobtns {
+    margin-top: 15px;
+  }
+
+  .herobtns a {
+    display: inline-block;
+    padding: 13px 30px;
+    background-color: #4a2c25;
+    color: #fffdfa;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: 0.3s;
+  }
+
+  .herobtns a:hover {
+    background-color: #a47c62;
+  }
+
+  .heroimg {
+    width: 85%;
+    max-width: 320px;
+  }
+
+  .heroimg img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+}
+@media (min-width: 661px) and (max-width: 1023px) {
+  .hero {
+    width: 100%;
+    min-height: 85vh;
+    padding: 60px 45px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    background-color: #f7f3ed;
+  }
+
+  .herotext {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .herotext p:first-child {
+    color: #a47c62;
+    font-size: 16px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+
+  .herotext h1 {
+    color: #4a2c25;
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 6vw, 58px);
+    line-height: 1.2;
+  }
+
+  .herotext h2 {
+    color: #a47c62;
+    font-size: 23px;
+    font-weight: 500;
+  }
+
+  .herotext p {
+    color: #80685c;
+    font-size: 15px;
+    line-height: 1.9;
+  }
+
+  .herobtns {
+    margin-top: 15px;
+  }
+
+  .herobtns a {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: #4a2c25;
+    color: #fffdfa;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: 0.3s;
+  }
+
+  .herobtns a:hover {
+    background-color: #a47c62;
+  }
+
+  .heroimg {
+    width: 42%;
+  }
+
+  .heroimg img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+}
+@media (min-width: 1024px) {
+  .hero {
+    width: 100%;
+    min-height: 90vh;
+    padding: 80px 10%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    background-color: #f7f3ed;
+  }
+
+  .herotext {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .herotext p:first-child {
+    color: #a47c62;
+    font-size: 17px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+  }
+
+  .herotext h1 {
+    color: #4a2c25;
+    font-family: Georgia, serif;
+    font-size: clamp(55px, 5vw, 76px);
+    line-height: 1.15;
+  }
+
+  .herotext h2 {
+    color: #a47c62;
+    font-size: 28px;
+    font-weight: 500;
+  }
+
+  .herotext p {
+    max-width: 650px;
+    color: #80685c;
+    font-size: 16px;
+    line-height: 2;
+  }
+
+  .herobtns {
+    margin-top: 20px;
+  }
+
+  .herobtns a {
+    display: inline-block;
+    padding: 16px 38px;
+    background-color: #4a2c25;
+    color: #fffdfa;
+    text-decoration: none;
+    font-size: 15px;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+  }
+
+  .herobtns a:hover {
+    background-color: #a47c62;
+    transform: translateY(-3px);
+  }
+
+  .heroimg {
+    width: 42%;
+    max-width: 500px;
+  }
+
+  .heroimg img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+}

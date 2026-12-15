@@ -1,0 +1,225 @@
+@media (max-width: 660px) {
+  .contact {
+    width: 100%;
+    padding: 65px 20px;
+    background-color: #f7f3ed;
+    color: #4a2c25;
+    text-align: center;
+  }
+
+  .contacttitle {
+    max-width: 100%;
+    margin: 0 auto 35px;
+  }
+
+  .contacttitle span {
+    color: #a47c62;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+  }
+
+  .contacttitle h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    margin: 15px 0;
+    color: #4a2c25;
+  }
+
+  .contacttitle p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #80685c;
+  }
+
+  .contactinfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .contactinfo > a:first-child {
+    color: #4a2c25;
+    font-size: 14px;
+    text-decoration: none;
+  }
+
+  .contactlinks {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .contactlinks a {
+    color: #80685c;
+    font-size: 14px;
+    text-decoration: none;
+  }
+
+  .contactbtn {
+    display: inline-block;
+    padding: 13px 28px;
+    background-color: #4a2c25;
+    color: #f7f3ed;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+  }
+}
+@media (min-width: 661px) and (max-width: 1023px) {
+  .contact {
+    width: 100%;
+    padding: 85px 45px;
+    background-color: #f7f3ed;
+    color: #4a2c25;
+    text-align: center;
+  }
+
+  .contacttitle {
+    max-width: 550px;
+    margin: 0 auto 40px;
+  }
+
+  .contacttitle span {
+    color: #a47c62;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 600;
+  }
+
+  .contacttitle h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 38px;
+    margin: 18px 0;
+    color: #4a2c25;
+  }
+
+  .contacttitle p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #80685c;
+  }
+
+  .contactinfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+  }
+
+  .contactinfo > a:first-child {
+    color: #4a2c25;
+    font-size: 16px;
+    text-decoration: none;
+  }
+
+  .contactlinks {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+  }
+
+  .contactlinks a {
+    color: #80685c;
+    font-size: 15px;
+    text-decoration: none;
+  }
+  .contactbtn {
+    display: inline-block;
+    padding: 15px 35px;
+    background-color: #4a2c25;
+    color: #f7f3ed;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+  }
+}
+@media (min-width: 1024px) {
+  .contact {
+    width: 100%;
+    padding: 100px 9%;
+    background-color: #f7f3ed;
+    color: #4a2c25;
+    text-align: center;
+  }
+
+  .contacttitle {
+    max-width: 650px;
+    margin: 0 auto 45px;
+  }
+
+  .contacttitle span {
+    color: #a47c62;
+    font-size: 14px;
+    letter-spacing: 4px;
+    font-weight: 600;
+  }
+
+  .contacttitle h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 48px;
+    margin: 20px 0;
+    color: #4a2c25;
+  }
+
+  .contacttitle p {
+    font-size: 16px;
+    line-height: 2;
+    color: #80685c;
+  }
+
+  .contactinfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .contactinfo > a:first-child {
+    color: #4a2c25;
+    font-size: 17px;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  .contactlinks {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+  }
+
+  .contactlinks a {
+    color: #80685c;
+    font-size: 16px;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  .contactbtn {
+    display: inline-block;
+    padding: 16px 40px;
+    background-color: #4a2c25;
+    color: #f7f3ed;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+  }
+
+  .contactlinks a:hover,
+  .contactinfo > a:first-child:hover {
+    color: #a47c62;
+  }
+
+  .contactbtn:hover {
+    background-color: #a47c62;
+    color: #fffdfa;
+    transform: translateY(-3px);
+  }
+}

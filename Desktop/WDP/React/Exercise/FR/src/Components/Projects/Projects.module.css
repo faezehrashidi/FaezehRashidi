@@ -1,0 +1,304 @@
+@media (max-width: 660px) {
+  .projects {
+    width: 100%;
+    padding: 65px 20px;
+    background-color: #fffdfa;
+    color: #4a2c25;
+  }
+
+  .projectstitle {
+    text-align: center;
+    margin-bottom: 35px;
+  }
+
+  .projectstitle span {
+    font-family: "Poppins-Regular";
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #a47c62;
+  }
+
+  .projectstitle h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    color: #4a2c25;
+    margin: 12px 0;
+  }
+
+  .projectstitle p {
+    font-family: "Poppins-Regular";
+    font-size: 12px;
+    line-height: 1.8;
+    color: #85736b;
+  }
+
+  .projectscontainer {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .projectcard {
+    width: 100%;
+    overflow: hidden;
+    background-color: #f7f3ed;
+    border: 1px solid #e8ded2;
+    border-radius: 12px;
+  }
+
+  .projectcard img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+  }
+
+  .projectinfo {
+    padding: 20px;
+  }
+
+  .projectinfo h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 19px;
+    color: #4a2c25;
+    margin-bottom: 12px;
+  }
+
+  .projectinfo p {
+    font-family: "Poppins-Regular";
+    font-size: 12px;
+    line-height: 1.8;
+    color: #85736b;
+    margin-bottom: 15px;
+  }
+
+  .projectinfo span {
+    font-family: "Poppins-Regular";
+    font-size: 11px;
+    color: #a47c62;
+  }
+
+  .projectlinks {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+  }
+
+  .projectlinks a {
+    font-family: "Poppins-Regular";
+    font-size: 12px;
+    color: #4a2c25;
+    text-decoration: none;
+    border-bottom: 1px solid #a47c62;
+    padding-bottom: 4px;
+  }
+}
+
+@media (min-width: 661px) and (max-width: 1023px) {
+  .projects {
+    width: 100%;
+    padding: 85px 45px;
+    background-color: #fffdfa;
+    color: #4a2c25;
+  }
+
+  .projectstitle {
+    text-align: center;
+    margin-bottom: 45px;
+  }
+
+  .projectstitle span {
+    font-family: "Poppins-Regular";
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #a47c62;
+  }
+
+  .projectstitle h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 38px;
+    color: #4a2c25;
+    margin: 14px 0;
+  }
+
+  .projectstitle p {
+    font-family: "Poppins-Regular";
+    font-size: 14px;
+    line-height: 1.9;
+    color: #85736b;
+  }
+
+  .projectscontainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .projectcard {
+    width: 100%;
+    overflow: hidden;
+    background-color: #f7f3ed;
+    border: 1px solid #e8ded2;
+    border-radius: 14px;
+  }
+
+  .projectcard img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+  }
+
+  .projectinfo {
+    padding: 24px;
+  }
+
+  .projectinfo h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    color: #4a2c25;
+    margin-bottom: 14px;
+  }
+
+  .projectinfo p {
+    font-family: "Poppins-Regular";
+    font-size: 13px;
+    line-height: 1.8;
+    color: #85736b;
+    margin-bottom: 18px;
+  }
+
+  .projectinfo span {
+    font-family: "Poppins-Regular";
+    font-size: 12px;
+    color: #a47c62;
+  }
+
+  .projectlinks {
+    display: flex;
+    gap: 24px;
+    margin-top: 22px;
+  }
+
+  .projectlinks a {
+    font-family: "Poppins-Regular";
+    font-size: 13px;
+    color: #4a2c25;
+    text-decoration: none;
+    border-bottom: 1px solid #a47c62;
+    padding-bottom: 5px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .projects {
+    width: 100%;
+    padding: 100px 9%;
+    background-color: #fffdfa;
+    color: #4a2c25;
+  }
+
+  .projectstitle {
+    text-align: center;
+    margin-bottom: 55px;
+  }
+
+  .projectstitle span {
+    font-family: "Poppins-Regular";
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: #a47c62;
+  }
+
+  .projectstitle h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 48px;
+    color: #4a2c25;
+    margin: 15px 0;
+  }
+
+  .projectstitle p {
+    font-family: "Poppins-Regular";
+    font-size: 15px;
+    line-height: 1.9;
+    color: #85736b;
+  }
+
+  .projectscontainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  .projectcard {
+    width: 100%;
+    overflow: hidden;
+    background-color: #f7f3ed;
+    border: 1px solid #e8ded2;
+    border-radius: 16px;
+    transition: 0.3s ease;
+  }
+
+  .projectcard:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(74, 44, 37, 0.09);
+    border-color: #a47c62;
+  }
+
+  .projectcard img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s ease;
+  }
+
+  .projectcard:hover img {
+    transform: scale(1.03);
+  }
+
+  .projectinfo {
+    padding: 28px;
+  }
+
+  .projectinfo h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    color: #4a2c25;
+    margin-bottom: 15px;
+  }
+
+  .projectinfo p {
+    font-family: "Poppins-Regular";
+    font-size: 13px;
+    line-height: 1.9;
+    color: #85736b;
+    margin-bottom: 20px;
+  }
+
+  .projectinfo span {
+    font-family: "Poppins-Regular";
+    font-size: 12px;
+    color: #a47c62;
+  }
+
+  .projectlinks {
+    display: flex;
+    gap: 25px;
+    margin-top: 25px;
+  }
+
+  .projectlinks a {
+    font-family: "Poppins-Regular";
+    font-size: 13px;
+    color: #4a2c25;
+    text-decoration: none;
+    border-bottom: 1px solid #a47c62;
+    padding-bottom: 5px;
+    transition: 0.3s ease;
+  }
+
+  .projectlinks a:hover {
+    color: #a47c62;
+  }
+}
